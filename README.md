@@ -1,128 +1,69 @@
+# Pizza Sales Performance (2015)
 
-# Pizza Sales Report 
+**Charity Umoh, Business Analyst | Business Intelligence**
 
-## Project Overview
+A full year of sales for a pizza restaurant: $817,860 in revenue from 21,350 orders. I used SQL to answer the questions an owner actually asks: **when do we make our money, what sells, and what is taking up space on the menu?**
 
-This project aims to leverage SQL for comprehensive data analysis and Power BI for advanced visualization to deeply understand pizza sales dynamics. By examining sales trends, popular pizza varieties, and customer preferences, the project seeks to optimize operational strategies, enhance marketing initiatives, and improve decision-making processes. The ultimate goal is to derive actionable insights that drive business growth, increase customer satisfaction, and streamline operational efficiency within the pizza sales domain.
+![Revenue by hour](images/revenue_by_hour.png)
+
+---
+
+## The short answer
+
+The business runs on two rushes. Lunch and early dinner bring in 48% of revenue in just four hours a day, and Friday is the strongest day by far. Large pizzas carry the menu, while XL and XXL sizes and a handful of slow pizzas add complexity for very little return.
+
+## Headline numbers
+
+| Revenue | Orders | Pizzas sold | Average order value | Pizzas per order |
+|---|---|---|---|---|
+| $817,860 | 21,350 | 49,574 | $38.31 | 2.32 |
+
+## Key findings
+
+**1. Four hours make almost half the money.**
+12:00 to 13:59 brings in 26.7% of revenue, and 17:00 to 18:59 another 21.4%. Before 11:00 and from 22:00 onwards, sales are close to zero (about 3% combined).
+
+**2. Friday is 40% busier than Sunday.**
+Friday averages 70.8 orders per trading day against 50.5 on Sunday. Thursday (62.3) and Saturday (60.7) are the next strongest.
+
+**3. Large pizzas carry the business.**
+Large is 45.9% of revenue, medium 30.5% and small 21.8%. XL and XXL together are only 1.8%, with just 28 XXL pizzas sold in the whole year.
+
+**4. Chicken pizzas are the top earners.**
+The Thai Chicken, Barbecue Chicken and California Chicken pizzas are the top three by revenue, each above 5%. The top five pizzas bring in 24.5% of revenue between them.
+
+**5. The bottom five earn less than 9% combined.**
+The Brie Carre is the weakest at 1.4% of revenue and is only sold in one size. The Green Garden, Spinach Supreme, Mediterranean and Spinach Pesto each sit below 2%.
+
+**6. Demand is steady across the year.**
+Every month sits between 7.8% and 8.9% of revenue. July is the strongest month, and September and October the weakest. There is no big seasonal swing to plan around.
+
+## What I would recommend
+
+These are proposals for discussion, based on what the data shows.
+
+1. **Staff and prep around the two rushes.** Put the most people and dough on 12:00 to 13:59 and 17:00 to 18:59, and on Fridays. Review whether opening before 11:00 is worth the cost.
+2. **Drop or rethink XXL.** 28 sales in a year does not justify the extra boxes, prep and menu space.
+3. **Review the bottom five pizzas.** Remove, rework or bundle them. Start with the Brie Carre.
+4. **Lift order value on quiet days.** A Sunday and Tuesday bundle (for example a large chicken pizza plus a side) could pull orders toward the weaker days.
+
+## Dashboard
 
 ![Dashboard](https://github.com/Xharity/Pizza-Sales-Report/assets/173803485/4421aaa6-c329-47df-8002-814f50a031ee)
 
-## Data Sources 
+## How I built it
 
-The dataset for this analysis is the Pizza Sales file containing information about the sales made by this Pizza company 
+| Step | What I did |
+|---|---|
+| Data | 48,620 order lines from 1 January to 31 December 2015: order date and time, pizza, size, category, quantity and price. |
+| Checks | No blank values. Every line reconciles (quantity × unit price = total price). |
+| SQL | SQL Server queries for KPIs, hourly and weekday patterns, size and category mix, and top and bottom pizzas. All queries are in [`sql/pizza_analysis.sql`](sql/pizza_analysis.sql). |
+| Power BI | KPI cards, daily and monthly order trends, category and size mix, best and worst sellers. |
 
-## Tools
+**Method note.** Weekday comparisons use orders per trading day, not total orders, because some weekdays had more closed days than others in 2015.
 
-- MS OFFICE/ Excel
-- SQL
-  -MS SQL SERVER
-- PowerBI
-   - [Dashboard]()
+---
 
-## Data Cleaning and Inspection
+**Tools:** SQL Server, Power BI, Excel
 
-In the initial data preparation phase, we performed the following tasks
-
-1. Data Loading and inspection 
-
-2. Handling missing values
-
-3. Data cleaning and formatting 
-    ![](https://github.com/Xharity/Pizza-Sales-Report/assets/173803485/45a57d48-da84-4ef6-9dfd-f6e945cbe411)
-
-![](https://github.com/Xharity/Pizza-Sales-Report/assets/173803485/1c1db3e6-5a76-4de1-b53f-d0ca54d6a5bd)
-
-## Business Questions 
-
-1. Analyze key indicators for our pizza sales data to gain insight into performance
-
-2. Daily Trend for total Orders
-
-3. Percentage of Sales by Pizza Category
-
-4. Total pizza sold by Pizza Category
-
-5. Top 5 Best sellers by Revenue, Total Quality and total Orders
-
-## Data Analysis
-
-1. Total Revenue 
-
-`select sum(total_price) as "total_revenue" from pizza_sales`
-
-2. Average Order Value
-
-`select sum(total_price) / count(distinct order_id) as "Avg_ Order_id" from pizza_sales`
-
-3. Total Pizza Sold 
-
-`select sum(quantity) as "total_pizza_sold" from pizza_sales`
-
-4. Total Orders 
-
-`select count(distinct order_id) as "total_orders" from pizza_sales`
-
-5. Averge Pizza Per order 
-
-`Select cast(cast(SUM(quantity) as decimal (10,2))/
-cast(COUNT(distinct order_id)as decimal(10,2)) as decimal(10,2)) from pizza_sales
-`
-
-6. Daily trend for Total orders 
-
-`select DATENAME(DW, order_date) as order_day, COUNT(distinct order_id) as Total_orders 
-from pizza_sales
-group by DATENAME(DW, order_date)
-`
-
-7. Monthly Trend for Total orders 
-
-`Select DATENAME(month, order_date) as "MONTH_Name", count(distinct order_id) as "total_orders"
-from pizza_sales
-group by DATENAME( month, order_date) 
-order by total_orders desc`
-
-8. Percentage of sales by Pizza size
-
-`Select pizza_category, SUM(total_price)* 100 / (select SUM(total_price) 
-from pizza_sales)as PCT
-from pizza_sales 
-group by  pizza_category`
-
-9. Total Pizza sold by Pizza category
-
-`select pizza_category, SUM(total_price) AS "total_price", SUM(total_price) * 100 / (select SUM(total_price) 
-from pizza_sales where MONTH(order_date) = 1)as PCT
-from pizza_sales 
-where MONTH(order_date) = 1
-group by  pizza_category`
-
-10. Top 5 best sellers by Revenue, Total Quantiyu and Total orders 
-
-`select pizza_size, SUM(total_price) AS "total_sales", CAST(SUM(total_price) * 100 
-/ (select SUM(total_price) 
-from pizza_sales) AS DECIMAL(10,2)) as PCT
-from pizza_sales 
-group by  pizza_size
-order by PCT DESC`
-
-`select pizza_size, CAST(SUM(total_price)AS DECIMAL(10,2)) AS "total_sales",
-CAST(SUM(total_price) * 100 
-/ (select SUM(total_price) 
-from pizza_sales WHERE DATEPART(QUARTER, order_date) = 1) AS DECIMAL(10,2)) as PCT
-from pizza_sales 
-WHERE DATEPART(QUARTER, order_date) = 1
-group by  pizza_size
-order by PCT DESC`
-
-A. Top 5 Pizza by Revenue 
-
-`SELECT top 5 Pizza_name, SUM(total_price) as "total_revenue" from pizza_sales
-group by pizza_name
-order by total_revenue DESC`
-
-B. Bottom 5 Pizaza by Revenue 
-
-`SELECT top 5 Pizza_name, SUM(total_price) as "total_revenue" from pizza_sales
-group by pizza_name
-order by total_revenue ASC`
+[Connect with me on LinkedIn](https://www.linkedin.com/in/umoh-charity-7065a5105/)
