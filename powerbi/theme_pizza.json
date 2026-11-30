@@ -1,0 +1,15 @@
+{
+  "name": "Pizza mustard",
+  "dataColors": ["#C98A12", "#2E3238", "#EDD39C", "#8E939B", "#B5432A", "#8A5E08"],
+  "background": "#FFFFFF",
+  "foreground": "#23262B",
+  "tableAccent": "#C98A12",
+  "good": "#2E3238",
+  "bad": "#B5432A",
+  "neutral": "#C3C7CE",
+  "textClasses": {
+    "title": { "fontFace": "Bookman Old Style", "fontSize": 14, "color": "#23262B" },
+    "label": { "fontFace": "Arial", "fontSize": 10, "color": "#23262B" },
+    "callout": { "fontFace": "Arial", "fontSize": 26, "color": "#2E3238" }
+  }
+}

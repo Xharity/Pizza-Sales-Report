@@ -1,0 +1,37 @@
+-- Pizza Sales Analytics: DAX measures (model: fact_order_line, dim_pizza, dim_date, dim_hour)
+
+Revenue = SUM ( fact_order_line[line_revenue] )
+
+Orders = DISTINCTCOUNT ( fact_order_line[order_id] )
+
+Pizzas Sold = SUM ( fact_order_line[quantity] )
+
+Average Order Value = DIVIDE ( [Revenue], [Orders] )
+
+Pizzas per Order = DIVIDE ( [Pizzas Sold], [Orders] )
+
+Trading Days = CALCULATE ( COUNTROWS ( dim_date ), dim_date[is_trading_day] = TRUE () )
+
+Orders per Trading Day = DIVIDE ( [Orders], [Trading Days] )
+
+Revenue per Trading Day = DIVIDE ( [Revenue], [Trading Days] )
+
+Share of Revenue = DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALL ( dim_pizza ) ) )
+
+Share of Pizzas = DIVIDE ( [Pizzas Sold], CALCULATE ( [Pizzas Sold], ALL ( dim_pizza ) ) )
+
+Average Price = DIVIDE ( [Revenue], [Pizzas Sold] )
+
+Revenue per Pizza Type = DIVIDE ( [Revenue], DISTINCTCOUNT ( dim_pizza[pizza_name] ) )
+
+
+Days with No Orders = CALCULATE ( COUNTROWS ( dim_date ), dim_date[is_trading_day] = FALSE () )
+
+-- Calculated column on dim_pizza (used as an axis, so a column, not a measure)
+dim_pizza[Price Band] =
+SWITCH ( TRUE (),
+    dim_pizza[price] < 15, "Under $15",
+    dim_pizza[price] < 20, "$15 to $19.99",
+    "$20 and over" )
+
+Orders Containing Pizza = DISTINCTCOUNT ( fact_order_line[order_id] )   -- per pizza type on the best and worst sellers page

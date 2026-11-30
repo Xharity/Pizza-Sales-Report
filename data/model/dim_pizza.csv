@@ -1,0 +1,92 @@
+pizza_key,pizza_name_id,pizza_name,pizza_size,size_order,category,ingredients,ingredient_count,price
+1,bbq_ckn_s,The Barbecue Chicken Pizza,S,1,Chicken,"Barbecued Chicken, Red Peppers, Green Peppers, Tomatoes, Red Onions, Barbecue Sauce",6,12.75
+2,bbq_ckn_m,The Barbecue Chicken Pizza,M,2,Chicken,"Barbecued Chicken, Red Peppers, Green Peppers, Tomatoes, Red Onions, Barbecue Sauce",6,16.75
+3,bbq_ckn_l,The Barbecue Chicken Pizza,L,3,Chicken,"Barbecued Chicken, Red Peppers, Green Peppers, Tomatoes, Red Onions, Barbecue Sauce",6,20.75
+4,cali_ckn_s,The California Chicken Pizza,S,1,Chicken,"Chicken, Artichoke, Spinach, Garlic, Jalapeno Peppers, Fontina Cheese, Gouda Cheese",7,12.75
+5,cali_ckn_m,The California Chicken Pizza,M,2,Chicken,"Chicken, Artichoke, Spinach, Garlic, Jalapeno Peppers, Fontina Cheese, Gouda Cheese",7,16.75
+6,cali_ckn_l,The California Chicken Pizza,L,3,Chicken,"Chicken, Artichoke, Spinach, Garlic, Jalapeno Peppers, Fontina Cheese, Gouda Cheese",7,20.75
+7,ckn_alfredo_s,The Chicken Alfredo Pizza,S,1,Chicken,"Chicken, Red Onions, Red Peppers, Mushrooms, Asiago Cheese, Alfredo Sauce",6,12.75
+8,ckn_alfredo_m,The Chicken Alfredo Pizza,M,2,Chicken,"Chicken, Red Onions, Red Peppers, Mushrooms, Asiago Cheese, Alfredo Sauce",6,16.75
+9,ckn_alfredo_l,The Chicken Alfredo Pizza,L,3,Chicken,"Chicken, Red Onions, Red Peppers, Mushrooms, Asiago Cheese, Alfredo Sauce",6,20.75
+10,ckn_pesto_s,The Chicken Pesto Pizza,S,1,Chicken,"Chicken, Tomatoes, Red Peppers, Spinach, Garlic, Pesto Sauce",6,12.75
+11,ckn_pesto_m,The Chicken Pesto Pizza,M,2,Chicken,"Chicken, Tomatoes, Red Peppers, Spinach, Garlic, Pesto Sauce",6,16.75
+12,ckn_pesto_l,The Chicken Pesto Pizza,L,3,Chicken,"Chicken, Tomatoes, Red Peppers, Spinach, Garlic, Pesto Sauce",6,20.75
+13,southw_ckn_s,The Southwest Chicken Pizza,S,1,Chicken,"Chicken, Tomatoes, Red Peppers, Red Onions, Jalapeno Peppers, Corn, Cilantro, Chipotle Sauce",8,12.75
+14,southw_ckn_m,The Southwest Chicken Pizza,M,2,Chicken,"Chicken, Tomatoes, Red Peppers, Red Onions, Jalapeno Peppers, Corn, Cilantro, Chipotle Sauce",8,16.75
+15,southw_ckn_l,The Southwest Chicken Pizza,L,3,Chicken,"Chicken, Tomatoes, Red Peppers, Red Onions, Jalapeno Peppers, Corn, Cilantro, Chipotle Sauce",8,20.75
+16,thai_ckn_s,The Thai Chicken Pizza,S,1,Chicken,"Chicken, Pineapple, Tomatoes, Red Peppers, Thai Sweet Chilli Sauce",5,12.75
+17,thai_ckn_m,The Thai Chicken Pizza,M,2,Chicken,"Chicken, Pineapple, Tomatoes, Red Peppers, Thai Sweet Chilli Sauce",5,16.75
+18,thai_ckn_l,The Thai Chicken Pizza,L,3,Chicken,"Chicken, Pineapple, Tomatoes, Red Peppers, Thai Sweet Chilli Sauce",5,20.75
+19,big_meat_s,The Big Meat Pizza,S,1,Classic,"Bacon, Pepperoni, Italian Sausage, Chorizo Sausage",4,12.00
+20,classic_dlx_s,The Classic Deluxe Pizza,S,1,Classic,"Pepperoni, Mushrooms, Red Onions, Red Peppers, Bacon",5,12.00
+21,classic_dlx_m,The Classic Deluxe Pizza,M,2,Classic,"Pepperoni, Mushrooms, Red Onions, Red Peppers, Bacon",5,16.00
+22,classic_dlx_l,The Classic Deluxe Pizza,L,3,Classic,"Pepperoni, Mushrooms, Red Onions, Red Peppers, Bacon",5,20.50
+23,the_greek_s,The Greek Pizza,S,1,Classic,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",6,12.00
+24,the_greek_m,The Greek Pizza,M,2,Classic,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",6,16.00
+25,the_greek_l,The Greek Pizza,L,3,Classic,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",6,20.50
+26,the_greek_xl,The Greek Pizza,XL,4,Classic,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",6,25.50
+27,the_greek_xxl,The Greek Pizza,XXL,5,Classic,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions",6,35.95
+28,hawaiian_s,The Hawaiian Pizza,S,1,Classic,"Sliced Ham, Pineapple, Mozzarella Cheese",3,10.50
+29,hawaiian_m,The Hawaiian Pizza,M,2,Classic,"Sliced Ham, Pineapple, Mozzarella Cheese",3,13.25
+30,hawaiian_l,The Hawaiian Pizza,L,3,Classic,"Sliced Ham, Pineapple, Mozzarella Cheese",3,16.50
+31,ital_cpcllo_s,The Italian Capocollo Pizza,S,1,Classic,"Capocollo, Red Peppers, Tomatoes, Goat Cheese, Garlic, Oregano",6,12.00
+32,ital_cpcllo_m,The Italian Capocollo Pizza,M,2,Classic,"Capocollo, Red Peppers, Tomatoes, Goat Cheese, Garlic, Oregano",6,16.00
+33,ital_cpcllo_l,The Italian Capocollo Pizza,L,3,Classic,"Capocollo, Red Peppers, Tomatoes, Goat Cheese, Garlic, Oregano",6,20.50
+34,napolitana_s,The Napolitana Pizza,S,1,Classic,"Tomatoes, Anchovies, Green Olives, Red Onions, Garlic",5,12.00
+35,napolitana_m,The Napolitana Pizza,M,2,Classic,"Tomatoes, Anchovies, Green Olives, Red Onions, Garlic",5,16.00
+36,napolitana_l,The Napolitana Pizza,L,3,Classic,"Tomatoes, Anchovies, Green Olives, Red Onions, Garlic",5,20.50
+37,pepperoni_s,The Pepperoni Pizza,S,1,Classic,"Mozzarella Cheese, Pepperoni",2,9.75
+38,pepperoni_m,The Pepperoni Pizza,M,2,Classic,"Mozzarella Cheese, Pepperoni",2,12.50
+39,pepperoni_l,The Pepperoni Pizza,L,3,Classic,"Mozzarella Cheese, Pepperoni",2,15.25
+40,pep_msh_pep_s,"The Pepperoni, Mushroom, and Peppers Pizza",S,1,Classic,"Pepperoni, Mushrooms, Green Peppers",3,11.00
+41,pep_msh_pep_m,"The Pepperoni, Mushroom, and Peppers Pizza",M,2,Classic,"Pepperoni, Mushrooms, Green Peppers",3,14.50
+42,pep_msh_pep_l,"The Pepperoni, Mushroom, and Peppers Pizza",L,3,Classic,"Pepperoni, Mushrooms, Green Peppers",3,17.50
+43,brie_carre_s,The Brie Carre Pizza,S,1,Supreme,"Brie Carre Cheese, Prosciutto, Caramelized Onions, Pears, Thyme, Garlic",6,23.65
+44,calabrese_s,The Calabrese Pizza,S,1,Supreme,"?duja Salami, Pancetta, Tomatoes, Red Onions, Friggitello Peppers, Garlic",6,12.25
+45,calabrese_m,The Calabrese Pizza,M,2,Supreme,"?duja Salami, Pancetta, Tomatoes, Red Onions, Friggitello Peppers, Garlic",6,16.25
+46,calabrese_l,The Calabrese Pizza,L,3,Supreme,"?duja Salami, Pancetta, Tomatoes, Red Onions, Friggitello Peppers, Garlic",6,20.25
+47,ital_supr_s,The Italian Supreme Pizza,S,1,Supreme,"Calabrese Salami, Capocollo, Tomatoes, Red Onions, Green Olives, Garlic",6,12.50
+48,ital_supr_m,The Italian Supreme Pizza,M,2,Supreme,"Calabrese Salami, Capocollo, Tomatoes, Red Onions, Green Olives, Garlic",6,16.50
+49,ital_supr_l,The Italian Supreme Pizza,L,3,Supreme,"Calabrese Salami, Capocollo, Tomatoes, Red Onions, Green Olives, Garlic",6,20.75
+50,peppr_salami_s,The Pepper Salami Pizza,S,1,Supreme,"Genoa Salami, Capocollo, Pepperoni, Tomatoes, Asiago Cheese, Garlic",6,12.50
+51,peppr_salami_m,The Pepper Salami Pizza,M,2,Supreme,"Genoa Salami, Capocollo, Pepperoni, Tomatoes, Asiago Cheese, Garlic",6,16.50
+52,peppr_salami_l,The Pepper Salami Pizza,L,3,Supreme,"Genoa Salami, Capocollo, Pepperoni, Tomatoes, Asiago Cheese, Garlic",6,20.75
+53,prsc_argla_s,The Prosciutto and Arugula Pizza,S,1,Supreme,"Prosciutto di San Daniele, Arugula, Mozzarella Cheese",3,12.50
+54,prsc_argla_m,The Prosciutto and Arugula Pizza,M,2,Supreme,"Prosciutto di San Daniele, Arugula, Mozzarella Cheese",3,16.50
+55,prsc_argla_l,The Prosciutto and Arugula Pizza,L,3,Supreme,"Prosciutto di San Daniele, Arugula, Mozzarella Cheese",3,20.75
+56,sicilian_s,The Sicilian Pizza,S,1,Supreme,"Coarse Sicilian Salami, Tomatoes, Green Olives, Luganega Sausage, Onions, Garlic",6,12.25
+57,sicilian_m,The Sicilian Pizza,M,2,Supreme,"Coarse Sicilian Salami, Tomatoes, Green Olives, Luganega Sausage, Onions, Garlic",6,16.25
+58,sicilian_l,The Sicilian Pizza,L,3,Supreme,"Coarse Sicilian Salami, Tomatoes, Green Olives, Luganega Sausage, Onions, Garlic",6,20.25
+59,soppressata_s,The Soppressata Pizza,S,1,Supreme,"Soppressata Salami, Fontina Cheese, Mozzarella Cheese, Mushrooms, Garlic",5,12.50
+60,soppressata_m,The Soppressata Pizza,M,2,Supreme,"Soppressata Salami, Fontina Cheese, Mozzarella Cheese, Mushrooms, Garlic",5,16.50
+61,soppressata_l,The Soppressata Pizza,L,3,Supreme,"Soppressata Salami, Fontina Cheese, Mozzarella Cheese, Mushrooms, Garlic",5,20.75
+62,spicy_ital_s,The Spicy Italian Pizza,S,1,Supreme,"Capocollo, Tomatoes, Goat Cheese, Artichokes, Peperoncini verdi, Garlic",6,12.50
+63,spicy_ital_m,The Spicy Italian Pizza,M,2,Supreme,"Capocollo, Tomatoes, Goat Cheese, Artichokes, Peperoncini verdi, Garlic",6,16.50
+64,spicy_ital_l,The Spicy Italian Pizza,L,3,Supreme,"Capocollo, Tomatoes, Goat Cheese, Artichokes, Peperoncini verdi, Garlic",6,20.75
+65,spinach_supr_s,The Spinach Supreme Pizza,S,1,Supreme,"Spinach, Red Onions, Pepperoni, Tomatoes, Artichokes, Kalamata Olives, Garlic, Asiago Cheese",8,12.50
+66,spinach_supr_m,The Spinach Supreme Pizza,M,2,Supreme,"Spinach, Red Onions, Pepperoni, Tomatoes, Artichokes, Kalamata Olives, Garlic, Asiago Cheese",8,16.50
+67,spinach_supr_l,The Spinach Supreme Pizza,L,3,Supreme,"Spinach, Red Onions, Pepperoni, Tomatoes, Artichokes, Kalamata Olives, Garlic, Asiago Cheese",8,20.75
+68,five_cheese_l,The Five Cheese Pizza,L,3,Veggie,"Mozzarella Cheese, Provolone Cheese, Smoked Gouda Cheese, Romano Cheese, Blue Cheese, Garlic",6,18.50
+69,four_cheese_m,The Four Cheese Pizza,M,2,Veggie,"Ricotta Cheese, Gorgonzola Piccante Cheese, Mozzarella Cheese, Parmigiano Reggiano Cheese, Garlic",5,14.75
+70,four_cheese_l,The Four Cheese Pizza,L,3,Veggie,"Ricotta Cheese, Gorgonzola Piccante Cheese, Mozzarella Cheese, Parmigiano Reggiano Cheese, Garlic",5,17.95
+71,green_garden_s,The Green Garden Pizza,S,1,Veggie,"Spinach, Mushrooms, Tomatoes, Green Olives, Feta Cheese",5,12.00
+72,green_garden_m,The Green Garden Pizza,M,2,Veggie,"Spinach, Mushrooms, Tomatoes, Green Olives, Feta Cheese",5,16.00
+73,green_garden_l,The Green Garden Pizza,L,3,Veggie,"Spinach, Mushrooms, Tomatoes, Green Olives, Feta Cheese",5,20.25
+74,ital_veggie_s,The Italian Vegetables Pizza,S,1,Veggie,"Eggplant, Artichokes, Tomatoes, Zucchini, Red Peppers, Garlic, Pesto Sauce",7,12.75
+75,ital_veggie_m,The Italian Vegetables Pizza,M,2,Veggie,"Eggplant, Artichokes, Tomatoes, Zucchini, Red Peppers, Garlic, Pesto Sauce",7,16.75
+76,ital_veggie_l,The Italian Vegetables Pizza,L,3,Veggie,"Eggplant, Artichokes, Tomatoes, Zucchini, Red Peppers, Garlic, Pesto Sauce",7,21.00
+77,mediterraneo_s,The Mediterranean Pizza,S,1,Veggie,"Spinach, Artichokes, Kalamata Olives, Sun-dried Tomatoes, Feta Cheese, Plum Tomatoes, Red Onions",7,12.00
+78,mediterraneo_m,The Mediterranean Pizza,M,2,Veggie,"Spinach, Artichokes, Kalamata Olives, Sun-dried Tomatoes, Feta Cheese, Plum Tomatoes, Red Onions",7,16.00
+79,mediterraneo_l,The Mediterranean Pizza,L,3,Veggie,"Spinach, Artichokes, Kalamata Olives, Sun-dried Tomatoes, Feta Cheese, Plum Tomatoes, Red Onions",7,20.25
+80,mexicana_s,The Mexicana Pizza,S,1,Veggie,"Tomatoes, Red Peppers, Jalapeno Peppers, Red Onions, Cilantro, Corn, Chipotle Sauce, Garlic",8,12.00
+81,mexicana_m,The Mexicana Pizza,M,2,Veggie,"Tomatoes, Red Peppers, Jalapeno Peppers, Red Onions, Cilantro, Corn, Chipotle Sauce, Garlic",8,16.00
+82,mexicana_l,The Mexicana Pizza,L,3,Veggie,"Tomatoes, Red Peppers, Jalapeno Peppers, Red Onions, Cilantro, Corn, Chipotle Sauce, Garlic",8,20.25
+83,spin_pesto_s,The Spinach Pesto Pizza,S,1,Veggie,"Spinach, Artichokes, Tomatoes, Sun-dried Tomatoes, Garlic, Pesto Sauce",6,12.50
+84,spin_pesto_m,The Spinach Pesto Pizza,M,2,Veggie,"Spinach, Artichokes, Tomatoes, Sun-dried Tomatoes, Garlic, Pesto Sauce",6,16.50
+85,spin_pesto_l,The Spinach Pesto Pizza,L,3,Veggie,"Spinach, Artichokes, Tomatoes, Sun-dried Tomatoes, Garlic, Pesto Sauce",6,20.75
+86,spinach_fet_s,The Spinach and Feta Pizza,S,1,Veggie,"Spinach, Mushrooms, Red Onions, Feta Cheese, Garlic",5,12.00
+87,spinach_fet_m,The Spinach and Feta Pizza,M,2,Veggie,"Spinach, Mushrooms, Red Onions, Feta Cheese, Garlic",5,16.00
+88,spinach_fet_l,The Spinach and Feta Pizza,L,3,Veggie,"Spinach, Mushrooms, Red Onions, Feta Cheese, Garlic",5,20.25
+89,veggie_veg_s,The Vegetables + Vegetables Pizza,S,1,Veggie,"Mushrooms, Tomatoes, Red Peppers, Green Peppers, Red Onions, Zucchini, Spinach, Garlic",8,12.00
+90,veggie_veg_m,The Vegetables + Vegetables Pizza,M,2,Veggie,"Mushrooms, Tomatoes, Red Peppers, Green Peppers, Red Onions, Zucchini, Spinach, Garlic",8,16.00
+91,veggie_veg_l,The Vegetables + Vegetables Pizza,L,3,Veggie,"Mushrooms, Tomatoes, Red Peppers, Green Peppers, Red Onions, Zucchini, Spinach, Garlic",8,20.25

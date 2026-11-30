@@ -1,0 +1,293 @@
+{
+ "pages": [
+  {
+   "kpis": [
+    {
+     "label": "Total revenue",
+     "value": "$817,860",
+     "sub": "January to December 2015",
+     "icon": "money",
+     "alert": false
+    },
+    {
+     "label": "Average order value",
+     "value": "$38.31",
+     "sub": "revenue per order",
+     "icon": "bag",
+     "alert": false
+    },
+    {
+     "label": "Total pizzas sold",
+     "value": "49,574",
+     "sub": "across 32 pizza types",
+     "icon": "pizza",
+     "alert": false
+    },
+    {
+     "label": "Total orders",
+     "value": "21,350",
+     "sub": "59.6 per trading day",
+     "icon": "receipt",
+     "alert": false
+    },
+    {
+     "label": "Pizzas per order",
+     "value": "2.32",
+     "sub": "average across all orders",
+     "icon": "plate",
+     "alert": false
+    },
+    {
+     "label": "No recorded orders",
+     "value": "7 days",
+     "sub": "358 trading days in 2015",
+     "icon": "closed",
+     "alert": true
+    }
+   ],
+   "cards": [
+    {
+     "kicker": "Orders by weekday",
+     "title": "Friday pulled ahead after 7 p.m.",
+     "sub": "Total orders by day of the week",
+     "img": "01_weekday.png",
+     "story": "Friday averaged 70.8 orders per trading day, compared with 50.5 on Sunday. After 7 p.m., Friday averaged 22.4 orders, compared with 12.8 from Monday to Thursday. That evening gap is where Friday's staffing needs differ most.",
+     "alert": false,
+     "aspect": 0.38392857142857145
+    },
+    {
+     "kicker": "Monthly orders",
+     "title": "October had the fewest orders but the second-highest daily average",
+     "sub": "Total orders by month",
+     "img": "02_month.png",
+     "story": "July led with 62.4 orders per trading day, followed by October at 61.0. Four Mondays in October had no orders recorded. The daily averages give a fairer comparison of days with recorded sales.",
+     "alert": true,
+     "aspect": 0.38392857142857145
+    },
+    {
+     "kicker": "Revenue by category",
+     "title": "All four categories contributed a similar share of revenue",
+     "sub": "Share of revenue by pizza category",
+     "img": "03_category_share.png",
+     "story": "Revenue shares ranged from 23.7% for Veggie to 26.9% for Classic. Chicken had the smallest range, with six pizza types, and earned the most revenue per type at $32,653.",
+     "alert": false,
+     "aspect": 0.44642857142857145
+    },
+    {
+     "kicker": "Revenue by size",
+     "title": "Large pizzas generated nearly half of revenue",
+     "sub": "Share of revenue by pizza size",
+     "img": "04_size_share.png",
+     "story": "Large pizzas made up 38% of pizzas sold and 45.9% of revenue. They averaged $19.80 each, compared with $12.36 for small pizzas. Medium and small pizzas contributed 30.5% and 21.8% of revenue, respectively.",
+     "alert": false,
+     "aspect": 0.44642857142857145
+    },
+    {
+     "kicker": "Volume by category",
+     "title": "Classic sold the most pizzas, while Chicken earned more per pizza",
+     "sub": "Pizzas sold by category, with average price per pizza",
+     "img": "05_category_sold.png",
+     "story": "Classic sold 14,888 pizzas, about 30% of total volume, at an average price of $14.78. Chicken sold 11,050 at an average of $17.73. The higher average price helped Chicken earn a similar share of revenue on fewer pizzas.",
+     "alert": false,
+     "aspect": 0.38392857142857145
+    },
+    {
+     "kicker": "Orders by hour",
+     "title": "Orders peaked at noon and again at 6 p.m.",
+     "sub": "Total orders by hour of the day",
+     "img": "06_hour.png",
+     "story": "Noon was the busiest hour with 2,520 orders, followed by 6 p.m. with 2,399. Dinner accounted for 39% of orders and lunch for 29%. Orders fell to about 1,470 an hour at 2 p.m. and 3 p.m.",
+     "alert": false,
+     "aspect": 0.38392857142857145
+    }
+   ],
+   "layout": "rail",
+   "where": "Pizza orders, January to December 2015",
+   "title": "Friday evenings led demand, and large pizzas brought in 46% of revenue.",
+   "lede": "The restaurant generated $817,860 from 21,350 orders in 2015, averaging $38.31 and 2.32 pizzas per order. July had the most orders, while October was nearly as busy per trading day. Friday was the busiest weekday, with most of its lead coming after 7 p.m. Classic pizzas led on volume, and large pizzas accounted for nearly half of revenue."
+  },
+  {
+   "kpis": [
+    {
+     "label": "Highest revenue",
+     "value": "Thai Chicken",
+     "sub": "$43,434 from 2,371 pizzas",
+     "icon": "star",
+     "alert": false
+    },
+    {
+     "label": "Most orders",
+     "value": "Classic Deluxe",
+     "sub": "2,329 orders, 2,453 pizzas",
+     "icon": "pizza",
+     "alert": false
+    },
+    {
+     "label": "Lowest on every measure",
+     "value": "Brie Carre",
+     "sub": "$11,589 from 490 pizzas on 480 orders",
+     "icon": "down",
+     "alert": true
+    }
+   ],
+   "cards": [
+    {
+     "kicker": "Top five by revenue",
+     "title": "Chicken pizzas took the top three revenue spots",
+     "sub": "Revenue by pizza type",
+     "img": "07_top_revenue.png",
+     "story": "Thai Chicken led at $43,434, followed by Barbecue Chicken at $42,768 and California Chicken at $41,410. The five highest-earning pizzas generated 24.5% of total revenue.",
+     "alert": false,
+     "aspect": 0.2569444444444444
+    },
+    {
+     "kicker": "Bottom five by revenue",
+     "title": "Brie Carre earned the least despite its premium price",
+     "sub": "Revenue by pizza type",
+     "img": "08_bottom_revenue.png",
+     "story": "Brie Carre is available in one size, a small priced at $23.65. It sold 490 pizzas and generated $11,589. Together, the five lowest-earning pizzas accounted for 8.8% of revenue.",
+     "alert": true,
+     "aspect": 0.2569444444444444
+    },
+    {
+     "kicker": "Top five by pizzas sold",
+     "title": "Just 82 pizzas separated first and fifth place",
+     "sub": "Pizzas sold by pizza type",
+     "img": "09_top_quantity.png",
+     "story": "Classic Deluxe sold 2,453 pizzas, while fifth-ranked Thai Chicken sold 2,371. The five highest-volume types sold 12,096 pizzas, about a quarter of all pizzas sold.",
+     "alert": false,
+     "aspect": 0.2569444444444444
+    },
+    {
+     "kicker": "Bottom five by pizzas sold",
+     "title": "Brie Carre sold about half as many as the next-lowest pizza",
+     "sub": "Pizzas sold by pizza type",
+     "img": "10_bottom_quantity.png",
+     "story": "Brie Carre sold 490 pizzas. The other four in the bottom five sold between 934 and 961. Calabrese and Soppressata averaged more than $17 per pizza and ranked higher on revenue than on volume.",
+     "alert": true,
+     "aspect": 0.2569444444444444
+    },
+    {
+     "kicker": "Top five by orders",
+     "title": "Classic Deluxe appeared on about one in nine orders",
+     "sub": "Orders containing each pizza type",
+     "img": "11_top_orders.png",
+     "story": "Classic Deluxe appeared on 2,329 orders. Hawaiian and Pepperoni were close behind at 2,280 and 2,278. Both ranked higher on orders than on revenue, with average prices of $13.33 and $12.47, respectively.",
+     "alert": false,
+     "aspect": 0.2569444444444444
+    },
+    {
+     "kicker": "Bottom five by orders",
+     "title": "Three pizzas consistently ranked near the bottom",
+     "sub": "Orders containing each pizza type",
+     "img": "12_bottom_orders.png",
+     "story": "Brie Carre, Mediterranean and Spinach Supreme were in the bottom five for orders, pizzas sold and revenue. Brie Carre appeared on 480 orders, about 2% of the total. Compare ingredient costs and contribution per pizza to see what each dish adds to the menu.",
+     "alert": true,
+     "aspect": 0.2569444444444444
+    }
+   ],
+   "layout": "sellers",
+   "where": "Pizza orders, January to December 2015",
+   "title": "Classic Deluxe led on orders. Thai Chicken led on revenue.",
+   "lede": "Classic Deluxe, Barbecue Chicken and Thai Chicken ranked in the top five for revenue, pizzas sold and orders. Classic Deluxe appeared on the most orders, while Chicken pizzas took the top three revenue spots. At the other end, Brie Carre, Mediterranean and Spinach Supreme ranked in the bottom five on all three measures, making them the first candidates for a closer menu review."
+  },
+  {
+   "kpis": [],
+   "cards": [],
+   "layout": "findings",
+   "where": "Pizza orders, January to December 2015",
+   "title": "Plan for Friday evenings, test large-pizza offers and review three menu items.",
+   "lede": "",
+   "pairs": [
+    {
+     "finding": "Friday's lead came mainly after 7 p.m.",
+     "action": "Review kitchen and delivery cover against Friday orders by hour, with particular attention to the period after 7 p.m.",
+     "alert": false
+    },
+    {
+     "finding": "Large pizzas generated 46% of revenue, and Chicken pizzas led the revenue rankings.",
+     "action": "Test featuring a large Chicken pizza alongside existing Classic offers. Track average order value and contribution per order during the test.",
+     "alert": false
+    },
+    {
+     "finding": "Brie Carre, Mediterranean and Spinach Supreme ranked in the bottom five on all three measures.",
+     "action": "Review ingredient cost and contribution per pizza before proposing changes to recipe, price or menu placement.",
+     "alert": true
+    },
+    {
+     "finding": "Brie Carre sold 490 pizzas and came in one size at $23.65.",
+     "action": "If the cost review supports a test, change one thing at a time, either size or price. Compare weekly units sold and contribution with a comparable period before the test.",
+     "alert": true
+    },
+    {
+     "finding": "Four October Mondays had no recorded orders.",
+     "action": "Confirm whether these were closures or gaps in the till records. Record closures explicitly so future reports can distinguish them from missing sales data.",
+     "alert": true
+    }
+   ],
+   "how": [
+    "I modelled 48,620 pizza order lines in DuckDB using a star schema with date, hour and pizza dimensions. The date dimension includes every day of 2015, so dates without recorded orders stay visible.",
+    "I built 11 SQL views and eight data-quality checks, then used Python to recalculate 112 figures from the raw file. All 112 matched the SQL results.",
+    "I exported the model for Power BI with DAX measures and a report theme."
+   ],
+   "weak": [
+    [
+     "Brie Carre",
+     "Supreme",
+     "490",
+     "480",
+     "$11,589"
+    ],
+    [
+     "Green Garden",
+     "Veggie",
+     "997",
+     "976",
+     "$13,956"
+    ],
+    [
+     "Spinach Supreme",
+     "Supreme",
+     "950",
+     "918",
+     "$15,278"
+    ],
+    [
+     "Mediterranean",
+     "Veggie",
+     "934",
+     "912",
+     "$15,361"
+    ],
+    [
+     "Spinach Pesto",
+     "Veggie",
+     "970",
+     "945",
+     "$15,596"
+    ]
+   ]
+  }
+ ],
+ "model_aspect": 0.5763440860215053,
+ "icons": {
+  "money": "<rect x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2.8\"/><path d=\"M6 9.5v5M18 9.5v5\"/>",
+  "receipt": "<path d=\"M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 21z\"/><path d=\"M9 8h6M9 12h6M9 16h3\"/>",
+  "bag": "<path d=\"M5 8h14l-1 12H6z\"/><path d=\"M9 8V6a3 3 0 0 1 6 0v2\"/>",
+  "star": "<path d=\"M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6-4.5-4.2 6.1-.8z\"/>",
+  "down": "<path d=\"M3 6l6 6 4-4 8 8\"/><path d=\"M15 16h6v-6\"/>",
+  "clock": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5V12l3 2\"/>",
+  "plate": "<circle cx=\"13\" cy=\"12\" r=\"7.5\"/><circle cx=\"13\" cy=\"12\" r=\"4\"/><path d=\"M3 4v6M3 14v6M1.8 4v4a1.2 1.2 0 0 0 2.4 0V4\"/>",
+  "calendar": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/>",
+  "quiet": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M9 15h6\"/>",
+  "burger": "<path d=\"M4 11a8 6 0 0 1 16 0z\"/><path d=\"M3.5 14.5h17\"/><path d=\"M5 18h14a1.5 1.5 0 0 1-1.5 2h-11A1.5 1.5 0 0 1 5 18z\"/>",
+  "daily": "<path d=\"M4 20V10M10 20V5M16 20v-7M22 20H2\"/>",
+  "pizza": "<path d=\"M12 21L3.5 6.5a12 12 0 0 1 17 0z\"/><path d=\"M5.2 9.3a9.5 9.5 0 0 1 13.6 0\"/><circle cx=\"10\" cy=\"12\" r=\"1\"/><circle cx=\"14\" cy=\"11.5\" r=\"1\"/><circle cx=\"12\" cy=\"16\" r=\"1\"/>",
+  "closed": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M9.5 12.5l5 5M14.5 12.5l-5 5\"/>"
+ },
+ "footers": [
+  "Source: pizza order records for 2015, 48,620 order lines across 32 pizza types. Every figure is reconciled between SQL and the raw file.",
+  "Orders count each order once per pizza type it contains. Revenue is the price paid for each pizza line.",
+  "Trading days are days with at least one order: 358 in 2015. Lunch is 11 a.m. to 2 p.m.; dinner is 5 p.m. to 9 p.m."
+ ]
+}

@@ -1,69 +1,82 @@
-# Pizza Sales Performance (2015)
+# Pizza Sales Analytics
 
 **Charity Umoh, Business Analyst | Business Intelligence**
 
-A full year of sales for a pizza restaurant: $817,860 in revenue from 21,350 orders. I used SQL to answer the questions an owner actually asks: **when do we make our money, what sells, and what is taking up space on the menu?**
+A full year review of **21,350 pizza orders** ($817,860) from 2015. I modelled the order lines as a star schema, answered each question with SQL, reconciled every reported figure in Python, and wrote it up as a three page brief for the owner, delivered as an editable PowerPoint file.
 
-![Revenue by hour](images/revenue_by_hour.png)
+**The questions:** what the business sells and when, which categories and sizes earn the revenue, and which pizzas are the best and worst sellers.
+
+![Executive brief, page 1](images/brief_page1.png)
+
+[Download the full brief (PowerPoint, editable)](report/executive_brief.pptx)
 
 ---
 
-## The short answer
+## What the data shows
 
-The business runs on two rushes. Lunch and early dinner bring in 48% of revenue in just four hours a day, and Friday is the strongest day by far. Large pizzas carry the menu, while XL and XXL sizes and a handful of slow pizzas add complexity for very little return.
+**Sales overview**
 
-## Headline numbers
+| Visual | Finding | Evidence |
+|---|---|---|
+| Daily trend | Friday took the most orders, Sunday the fewest | 3,538 against 2,624; most of Friday's lead came after 7 p.m. |
+| Monthly trend | July was the busiest month; October's low hides closed days | July 1,935 orders; October 1,646, but four of its Mondays had no orders, so per trading day it ranked second |
+| Sales by category | Revenue was spread evenly across the four categories | Classic 27%, Supreme 25%, Chicken 24%, Veggie 24%; Chicken earned the most per pizza type, $32,653 |
+| Sales by size | Large pizzas earned 46% of revenue | Medium 30%, Small 22%; XL and XXL (only on The Greek) 2% |
+| Pizzas sold by category | Classic sold the most pizzas at the lowest average price | 14,888 pizzas at $14.78 |
+| Orders by hour | Lunch peaked at noon and dinner at 6 p.m. | 2,520 and 2,399 orders; dinner 39% of orders, lunch 29% |
 
-| Revenue | Orders | Pizzas sold | Average order value | Pizzas per order |
-|---|---|---|---|---|
-| $817,860 | 21,350 | 49,574 | $38.31 | 2.32 |
+**Best and worst sellers**
 
-## Key findings
+| Measure | Top 5 | Bottom 5 |
+|---|---|---|
+| Revenue | Chicken pizzas took the top three places (Thai Chicken $43,434) | Brie Carre earned the least, $11,589; sold only as a small at $23.65 |
+| Pizzas sold | Classic Deluxe 2,453; the top five within 82 of each other | Brie Carre 490, about half the next lowest (934) |
+| Orders | Classic Deluxe on 2,329 orders | Brie Carre, Mediterranean and Spinach Supreme sit in the bottom five on every measure |
 
-**1. Four hours make almost half the money.**
-12:00 to 13:59 brings in 26.7% of revenue, and 17:00 to 18:59 another 21.4%. Before 11:00 and from 22:00 onwards, sales are close to zero (about 3% combined).
+## Proposed actions
 
-**2. Friday is 40% busier than Sunday.**
-Friday averages 70.8 orders per trading day against 50.5 on Sunday. Thursday (62.3) and Saturday (60.7) are the next strongest.
+1. **Review Brie Carre, Mediterranean and Spinach Supreme** using ingredient cost and contribution before changing the recipe, price or menu placement.
+2. **Test a second size or a lower price for Brie Carre**, and compare with the 490 pizzas sold in 2015.
+3. **Keep large pizzas at the centre of offers**, and track average order value when an offer runs.
+4. **Test featuring a Chicken pizza alongside Classic offers**, and track revenue per order.
+5. **Compare Friday evening staffing with orders by hour**, and check kitchen and delivery capacity for the peak.
+6. **Confirm whether the seven no order days were closures or till data gaps**, and record closures so daily averages stay accurate.
 
-**3. Large pizzas carry the business.**
-Large is 45.9% of revenue, medium 30.5% and small 21.8%. XL and XXL together are only 1.8%, with just 28 XXL pizzas sold in the whole year.
+![Executive brief, page 2: best and worst sellers](images/brief_page2.png)
 
-**4. Chicken pizzas are the top earners.**
-The Thai Chicken, Barbecue Chicken and California Chicken pizzas are the top three by revenue, each above 5%. The top five pizzas bring in 24.5% of revenue between them.
+![Executive brief, page 3: findings, actions and data model](images/brief_page3.png)
 
-**5. The bottom five earn less than 9% combined.**
-The Brie Carre is the weakest at 1.4% of revenue and is only sold in one size. The Green Garden, Spinach Supreme, Mediterranean and Spinach Pesto each sit below 2%.
-
-**6. Demand is steady across the year.**
-Every month sits between 7.8% and 8.9% of revenue. July is the strongest month, and September and October the weakest. There is no big seasonal swing to plan around.
-
-## What I would recommend
-
-These are proposals for discussion, based on what the data shows.
-
-1. **Staff and prep around the two rushes.** Put the most people and dough on 12:00 to 13:59 and 17:00 to 18:59, and on Fridays. Review whether opening before 11:00 is worth the cost.
-2. **Drop or rethink XXL.** 28 sales in a year does not justify the extra boxes, prep and menu space.
-3. **Review the bottom five pizzas.** Remove, rework or bundle them. Start with the Brie Carre.
-4. **Lift order value on quiet days.** A Sunday and Tuesday bundle (for example a large chicken pizza plus a side) could pull orders toward the weaker days.
-
-## Dashboard
-
-![Dashboard](https://github.com/Xharity/Pizza-Sales-Report/assets/173803485/4421aaa6-c329-47df-8002-814f50a031ee)
+---
 
 ## How I built it
 
-| Step | What I did |
-|---|---|
-| Data | 48,620 order lines from 1 January to 31 December 2015: order date and time, pizza, size, category, quantity and price. |
-| Checks | No blank values. Every line reconciles (quantity × unit price = total price). |
-| SQL | SQL Server queries for KPIs, hourly and weekday patterns, size and category mix, and top and bottom pizzas. All queries are in [`sql/pizza_analysis.sql`](sql/pizza_analysis.sql). |
-| Power BI | KPI cards, daily and monthly order trends, category and size mix, best and worst sellers. |
+| Layer | What it does | Files |
+|---|---|---|
+| **Database** | Star schema in DuckDB: `fact_order_line` (48,620 rows) with `dim_pizza` (91 pizza and size items), `dim_date` (every day of 2015, with a trading day flag) and `dim_hour` | [`sql/01_create_schema.sql`](sql/01_create_schema.sql), [`sql/02_load_from_staging.sql`](sql/02_load_from_staging.sql) |
+| **SQL** | 11 views, one per question, using CTEs and window functions (`RANK`, `MEDIAN`, `SUM() OVER`, `FILTER`) | [`sql/03_analysis_views.sql`](sql/03_analysis_views.sql) |
+| **Data quality** | 8 checks: 6 blocking (row counts, duplicates, price and revenue reconciliation, dates), 2 flags | [`sql/04_data_quality_checks.sql`](sql/04_data_quality_checks.sql) |
+| **Python** | Build pipeline, 89 figure reconciliation, charts, data model diagram, brief (HTML preview and PowerPoint) | [`python/`](python/) |
+| **Power BI** | Model export, DAX measures, theme and layout | [`powerbi/`](powerbi/) |
 
-**Method note.** Weekday comparisons use orders per trading day, not total orders, because some weekdays had more closed days than others in 2015.
+![Data model](images/model_pizza.png)
 
----
+### Run it
 
-**Tools:** SQL Server, Power BI, Excel
+```bash
+pip install duckdb pandas matplotlib playwright
+cd python
+python build_database.py      # builds data/pizza.duckdb, runs quality checks, exports data/model/*.csv
+python validate_findings.py   # 89 figures; exits 1 on any mismatch
+python make_charts.py
+python draw_data_model.py     # Power BI model view style, needs Playwright + Chrome
+python build_brief.py         # HTML preview + report/brief_content.json
+python render_brief.py        # page images for this README
+node build_pptx.js            # report/executive_brief.pptx (needs pptxgenjs and sharp)
+```
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/umoh-charity-7065a5105/)
+### Data notes
+
+- Orders for a pizza type count each order once, however many of that pizza it contains.
+- Orders per day divide by trading days, days with at least one order: 358 of 365 in 2015.
+- Lunch is orders placed from 11 a.m. to 2 p.m.; dinner from 5 p.m. to 9 p.m.
+- The source is clean: every line's revenue equals quantity times price, and each pizza code has one price all year.
