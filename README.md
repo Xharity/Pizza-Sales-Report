@@ -2,7 +2,9 @@
 
 **Charity Umoh, Business Analyst | Business Intelligence**
 
-A full year review of **21,350 pizza orders** ($817,860) from 2015. I modelled the order lines as a star schema, answered each question with SQL, reconciled every reported figure in Python, and wrote it up as a three page brief for the owner, delivered as an editable PowerPoint file.
+**Power BI | Power Query | DAX | SQL | Python**
+
+A full year review of **21,350 pizza orders** ($817,860) from 2015. I cleaned and prepared the data, modelled it as a star schema in Power BI with DAX measures and designed the report pages. I answered each question with SQL, reconciled every reported figure in Python, and wrote the findings up as a three page brief for the owner, delivered as an editable PowerPoint file.
 
 **The questions:** what the business sells and when, which categories and sizes earn the revenue, and which pizzas are the best and worst sellers.
 
@@ -11,6 +13,48 @@ A full year review of **21,350 pizza orders** ($817,860) from 2015. I modelled t
 [Download the full brief (PowerPoint, editable)](report/executive_brief.pptx)
 
 ---
+
+## Project overview
+
+The owner wanted a clear picture of a full year of trading: what sells, when it sells and which pizzas earn their place on the menu, so ordering, staffing and menu changes rest on the sales records.
+
+## Tools and technologies
+
+| Stage | Tools |
+|---|---|
+| Data source | One CSV extract of 48,620 order lines for 2015 |
+| Data cleaning and preparation | Python (pandas), SQL, Power Query |
+| Data model | Star schema: one fact table and three dimension tables |
+| Measures | DAX |
+| Visualisation | Power BI report pages, theme and layout; three page PowerPoint brief |
+| Validation | SQL data quality checks and a Python script that recalculates every reported figure |
+
+## Data cleaning and preparation
+
+1. Converted order dates (day, month, year) and order times from text to date and time values.
+2. Removed extra spaces from pizza names and ingredient lists.
+3. Built a pizza table of 91 pizza and size items, with sizes ordered from small to XXL and a count of ingredients for each pizza.
+4. Built a date table for every day of 2015 with a trading day flag, and an hour table that groups each hour into morning, lunch, afternoon, dinner and late.
+5. Ran eight data quality checks before loading the model. Six must pass: row counts match the source file, no duplicate order lines, every line total equals quantity times price, each pizza code has one price, revenue reconciles to the cent and every order falls in 2015. Two are flagged for the reader: 7 days in 2015 with no orders and 927 order lines with a quantity above one.
+
+## Power BI
+
+| Part | What I built | Files |
+|---|---|---|
+| Power Query | Loads the four cleaned model tables with the correct data types | [`data/model/`](data/model/) |
+| Data model | Star schema: `fact_order_line` with `dim_pizza`, `dim_date` and `dim_hour` | [`images/model_pizza.png`](images/model_pizza.png) |
+| DAX measures | Revenue, orders, pizzas sold, average order value, pizzas per order, orders per trading day, average price and revenue per pizza type | [`powerbi/measures.dax`](powerbi/measures.dax) |
+| Report | Two pages, sales overview, then best and worst sellers: six KPI cards across the top and each visual in its own box with its insight below it | [`powerbi/dashboard_layout.md`](powerbi/dashboard_layout.md) |
+| Theme | Mustard, with brick kept for problem areas only | [`powerbi/theme_pizza.json`](powerbi/theme_pizza.json) |
+
+![Data model](images/model_pizza.png)
+
+## Analysis areas
+
+1. Orders and revenue by day, month and hour.
+2. Revenue by category and by size.
+3. Pizzas sold and average price by category.
+4. The best and worst sellers by revenue, quantity and orders.
 
 ## What the data shows
 
@@ -48,7 +92,7 @@ A full year review of **21,350 pizza orders** ($817,860) from 2015. I modelled t
 
 ---
 
-## How I built it
+## How I validated it
 
 | Layer | What it does | Files |
 |---|---|---|
@@ -56,9 +100,6 @@ A full year review of **21,350 pizza orders** ($817,860) from 2015. I modelled t
 | **SQL** | 11 views, one per question, using CTEs and window functions (`RANK`, `MEDIAN`, `SUM() OVER`, `FILTER`) | [`sql/03_analysis_views.sql`](sql/03_analysis_views.sql) |
 | **Data quality** | 8 checks: 6 blocking (row counts, duplicates, price and revenue reconciliation, dates), 2 flags | [`sql/04_data_quality_checks.sql`](sql/04_data_quality_checks.sql) |
 | **Python** | Build pipeline, 89 figure reconciliation, charts, data model diagram, brief (HTML preview and PowerPoint) | [`python/`](python/) |
-| **Power BI** | Model export, DAX measures, theme and layout | [`powerbi/`](powerbi/) |
-
-![Data model](images/model_pizza.png)
 
 ### Run it
 
@@ -68,7 +109,7 @@ cd python
 python build_database.py      # builds data/pizza.duckdb, runs quality checks, exports data/model/*.csv
 python validate_findings.py   # 89 figures; exits 1 on any mismatch
 python make_charts.py
-python draw_data_model.py     # Power BI model view style, needs Playwright + Chrome
+python draw_data_model.py     # Power BI model view style, needs Playwright and Chrome
 python build_brief.py         # HTML preview + report/brief_content.json
 python render_brief.py        # page images for this README
 node build_pptx.js            # report/executive_brief.pptx (needs pptxgenjs and sharp)
